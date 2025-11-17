@@ -13,7 +13,7 @@ import { ref } from 'vue'
 import GameNav from './components/GameNav.vue'
 import GameFooter from './components/GameFooter.vue'
 
-const brand = 'GameBuddy'
+const brand = 'PlayList'
 const links = ref([
   { name: 'Home', to: '/' },
   { name: 'My Games', to: '/games' },
@@ -21,7 +21,7 @@ const links = ref([
   { name: 'Profile', to: '/profile' },
 ])
 
-const footerText = 'GameBuddy — for online gamers'
+const footerText = 'PlayList — for online gamers'
 
 function handleUpdateLinks(newLinks) {
   links.value = newLinks

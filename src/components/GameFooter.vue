@@ -1,6 +1,6 @@
 <template>
   <footer class="bg-dark text-white text-center py-3">
-    <div>{{ text }} — <small>Made by Axl</small></div>
+    <div>{{ text }} — <small>Made for gamers</small></div>
   </footer>
 </template>
 

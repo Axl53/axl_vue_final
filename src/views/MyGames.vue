@@ -51,7 +51,7 @@
 import { ref, reactive, watch, computed } from 'vue'
 import GameCard from '../components/GameCard.vue'
 
-const STORAGE = 'gamebuddy-games'
+const STORAGE = 'playlist-games'
 const suggestList = [
   { title: 'Apex Legends', genre: 'Battle Royale' },
   { title: 'Valorant', genre: 'FPS' },
